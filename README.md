@@ -2,6 +2,8 @@
 
 这是 **IconEditor macOS** 的公开发布仓库：不包含源码，提供最新安装包与截图预览。
 
+此项目思路来源于 [Inefy-03/IconEditor](https://github.com/Inefy-03/IconEditor)。
+
 ## 下载
 
 进入此仓库的 **Releases** 下载最新压缩包（解压后运行 `IconEditor.app`）。
