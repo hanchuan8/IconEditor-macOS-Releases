@@ -6,6 +6,12 @@
 
 进入此仓库的 **Releases** 下载最新压缩包（解压后运行 `IconEditor.app`）。
 
+## 配合手机端使用
+
+可配合 Android 手机端项目一起使用（导入导出与同步流程一致）：
+
+- https://github.com/Inefy-03/IconEditor
+
 ## 功能概览
 
 1. **MTZ / Module（.zip）主题**：创建、导入、编辑、导出
